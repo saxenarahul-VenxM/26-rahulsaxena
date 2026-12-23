@@ -16,7 +16,7 @@
 
 <hr>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://26-rahulsaxena.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://saxenarahul-venxm.github.io/Portfolio/)
 
 ---
 
@@ -24,11 +24,11 @@
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **[Portfolio](https://github.com/26-rahulsaxena/Portfolio)** | Personal e-portfolio with research, projects, gallery and contact pages | HTML · CSS · JavaScript | [Live](https://26-rahulsaxena.github.io/Portfolio/) |
-| **[Polycab Dashboard](https://github.com/26-rahulsaxena/Polycab_dashboard)** | Interactive financial dashboard for Polycab India (FY18–FY26): statements, ratios, segments, peers and share price | Python · Streamlit | [Live](https://polycabdashboard.streamlit.app/) |
-| **[Almanac](https://github.com/26-rahulsaxena/Almanac)** | Web app built with Next.js and TypeScript | Next.js · TypeScript | [Live](https://almanac-tau-orcin.vercel.app) |
-| **[Talent Auction](https://github.com/26-rahulsaxena/Talent-auctionn)** | Browser-based talent auction game | HTML | [Live](https://26-rahulsaxena.github.io/Talent-auctionn/) |
-| **[Sourav Tours & Travels](https://github.com/26-rahulsaxena/sourav-tours)** | Website, enquiry chatbot and staff dashboard for a travel business | CSS · HTML · Python | [Live](https://26-rahulsaxena.github.io/sourav-tours-site/) |
+| **[Portfolio](https://github.com/saxenarahul-VenxM/Portfolio)** | Personal e-portfolio with research, projects, gallery and contact pages | HTML · CSS · JavaScript | [Live](https://saxenarahul-venxm.github.io/Portfolio/) |
+| **[Polycab Dashboard](https://github.com/saxenarahul-VenxM/Polycab_dashboard)** | Interactive financial dashboard for Polycab India (FY18–FY26): statements, ratios, segments, peers and share price | Python · Streamlit | [Live](https://polycabdashboard.streamlit.app/) |
+| **[Almanac](https://github.com/saxenarahul-VenxM/Almanac)** | Web app built with Next.js and TypeScript | Next.js · TypeScript | [Live](https://almanac-woad-ten.vercel.app) |
+| **[Talent Auction](https://github.com/saxenarahul-VenxM/Talent-auctionn)** | Browser-based talent auction game | HTML | [Live](https://saxenarahul-venxm.github.io/Talent-auctionn/) |
+| **[Sourav Tours & Travels](https://github.com/saxenarahul-VenxM/sourav-tours)** | Website, enquiry chatbot and staff dashboard for a travel business | CSS · HTML · Python | [Live](https://saxenarahul-venxm.github.io/sourav-tours-site/) |
 
 ---
 
@@ -57,7 +57,7 @@
 
 ## 📫 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-f5a524?style=flat-square&logo=githubpages&logoColor=black)](https://26-rahulsaxena.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-f5a524?style=flat-square&logo=githubpages&logoColor=black)](https://saxenarahul-venxm.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/26-rahulsaxena)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulsaxena1104/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/RahulSa19876895)
